@@ -42,14 +42,15 @@ sudo sh get-docker.sh
 
 ### **安装docker和vertex**
 
-> 安装docker：
+安装docker：
 
-curl -fsSL https://get.docker.com -o get-docker.sh
-sudo sh get-docker.sh
+> curl -fsSL https://get.docker.com -o get-docker.sh
+
+> sudo sh get-docker.sh
 
 安装docker和vertex
 
-apt update -y &&
+> apt update -y &&
 apt upgrade -y &&
 apt install apparmor apparmor-utils -y &&
 apt install curl -y &&
