@@ -34,3 +34,21 @@ cd /opt/alist
 ./alist admin set NEW_PASSWORD
 
 docker exec -it alist ./alist admin random
+
+安装docker：
+
+curl -fsSL https://get.docker.com -o get-docker.sh
+sudo sh get-docker.sh
+
+### **安装docker和vertex**
+
+apt update -y &&
+apt upgrade -y &&
+apt install apparmor apparmor-utils -y &&
+apt install curl -y &&
+curl -fsSL https://get.docker.com -o get-docker.sh &&
+sh get-docker.sh &&
+timedatectl set-timezone Asia/Shanghai &&
+mkdir -p /root/vertex &&
+chmod 777 /root/vertex &&
+docker run -d --name vertex --restart unless-stopped --network host -v /root/vertex:/vertex -e TZ=Asia/Shanghai lswl/vertex:stable
